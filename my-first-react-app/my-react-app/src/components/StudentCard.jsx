@@ -21,9 +21,9 @@ function StudentCard({ student }) {
         />
       </div>
       
-      <div className="info-section">
+     <div className="info-section">
         <h3>{name}</h3>
-        <p className="student-id">รหัส: {id}</p>
+        <p class Name="student-id">รหัส: {id}</p>
         <p className="major">{major}</p>
         <p className="year">ชั้นปีที่ {year}</p>
         

@@ -27,7 +27,8 @@ function App() {
        
         />
          
-        < StudentCard />
+        < StudentCard /> 
+        
       </header>
     </div>
     
